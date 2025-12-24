@@ -57,8 +57,8 @@ requests       # Telegram API
 
 ### 1. Клонирование репозитория
 ```bash
-git clone <your-repo-url>
-cd security-detection-system
+git clone https://github.com/Rebe1Coding/gun_detection_arduino.git
+cd gun_detection_arduino
 ```
 
 ### 2. Установка Python зависимостей
@@ -69,7 +69,7 @@ pip install -r requirements.txt
 ### 3. Подготовка модели YOLO
 Поместите обученную модель по пути:
 ```
-content/runs/detect/train5/weights/best.pt
+model/best.pt
 ```
 
 ### 4. Настройка Telegram Bot
@@ -85,11 +85,6 @@ content/runs/detect/train5/weights/best.pt
 3. Скопируйте ваш **Chat ID**
 
 #### Настройка переменных окружения
-Создайте файл `.env` в корне проекта:
-```bash
-cp .env.example .env
-```
-
 Отредактируйте `.env`:
 ```env
 BOT_TOKEN=123456789:ABCdefGHIjklMNOpqrsTUVwxyz
