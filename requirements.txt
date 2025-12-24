@@ -1,0 +1,8 @@
+flet
+opencv-python
+ultralytics
+pyserial
+requests
+python-dotenv
+numpy
+pillow
